@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://insidepride.github.io/arseniy-klishev/sitemap.xml
+Sitemap: https://klishev.pro/sitemap.xml
