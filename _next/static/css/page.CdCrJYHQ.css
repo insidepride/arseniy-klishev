@@ -3,3 +3,5 @@
 /* Single video placeholder */
 ._emotionRail_k8ylw_141 > ._videoPlaceholder{grid-column:1/-1;min-height:30rem}
 @media(max-width:640px){._emotionRail_k8ylw_141 > ._videoPlaceholder{flex-basis:calc(100vw - 3rem);min-height:24rem}}
+/* Instagram is intentionally not used for this contact flow. */
+span[role="link"][aria-disabled="true"] { display: none; }
